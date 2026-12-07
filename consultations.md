@@ -16,10 +16,15 @@ key: consultations
 <div class="consultation-container">
 
     <div class="intro-section">
+        <span class="intro-mobile-name" aria-hidden="true">Michał Mazur</span>
         <div class="intro-text">
-            Are you looking to elevate your skills and forge a path in IT? With over 16 years of experience as a technical generalist in high-impact environments—including roles and cooperation with giants like Cisco, P&G, and Iqvia—I bring a hands-on, practical approach to 1:1 consulting and mentoring. Whether you're starting out or leveling up, we’ll focus on real outcomes: better decisions, cleaner execution, and systems you can actually maintain.
+            <p class="consultation-lead">When the problem itself is unclear, I help work out what needs to change before we choose a solution.</p>
+            <p>I’m Michał Mazur, a technology generalist with over a decade of engineering experience and training in cognitive coaching.</p>
         </div>
+        <img class="consultation-portrait" src="{{ '/assets/images/michal-mazur-profile.jpg' | relative_url }}" alt="Michał Mazur" width="480" height="640" fetchpriority="high">
     </div>
+
+    <p class="consultation-credentials">I’ve held engineering roles at Cisco and IQVIA and led technical delivery for Procter &amp; Gamble through Lingaro. I bring that experience to one-to-one mentoring and technical consulting, considering the business need alongside the technology.</p>
 
     <h2 class="section-title">My Expertise</h2>
 
@@ -91,30 +96,30 @@ key: consultations
         </div>
     </div>
 
-    <h2 class="section-title">My Educational Approach</h2>
-    <div class="expertise-grid">
-        <div class="expertise-card">
-            <span class="expertise-title">Practice, Practice, Practice</span>
-            We focus on hands-on exercises and real-world scenarios. I believe in <strong>deliberate practice</strong>—structured, challenging tasks designed to push your limits and provide immediate, actionable feedback.
-        </div>
-        <div class="expertise-card">
-            <span class="expertise-title">Hyper-Individualized</span>
-            No cookie-cutter curriculums. Every session is adapted to your specific goals, current pace, and progress. We pivot as needed to ensure you're always learning what matters most to <em>you</em>.
-        </div>
-        <div class="expertise-card">
-            <span class="expertise-title">Cognitive Coaching</span>
-            As a trained cognitive coach, I help you beyond just code. We’ll work on defining clear goals, maintaining motivation, and overcoming the mental or emotional blocks (like impostor syndrome) that might be holding you back.
-        </div>
-    </div>
-
     <div class="cta-container">
         <h2>Ready to level up?</h2>
-        <p>Kick off your coding journey with a <strong>free 30-minute consultation</strong> to see how things fit for you. It’s a no-pressure way for us to figure out what you need and how I can help.</p>
+        <p>Bring a problem you’re facing or a goal you’re working toward to a <strong>free 30-minute consultation</strong>. We’ll talk it through and see whether mentoring or technical consulting fits your situation.</p>
 
         <a href="#book-consultation" class="cta-button">Book Free Consultation</a>
 
         <div class="highlight-box">
             <strong>Transparent Pricing:</strong> After our chat, we’ll talk about pricing based on what you’re looking for, how long you want to learn, and how much time you can commit. If you’re really into learning and ready to dive deep, I’m here to make it work for your budget.
+        </div>
+    </div>
+
+    <h2 class="section-title">How we work</h2>
+    <div class="expertise-grid">
+        <div class="expertise-card">
+            <span class="expertise-title">Start with the situation</span>
+            I ask what needs to change and what has already been tried. We examine the assumptions behind the problem and how it connects to the wider system, including the business constraints.
+        </div>
+        <div class="expertise-card">
+            <span class="expertise-title">Mentoring or consulting</span>
+            In mentoring, I help develop skills through practice and feedback. In consulting, I help assess a specific problem and compare options. We choose the format around the situation and can work in an existing repository.
+        </div>
+        <div class="expertise-card">
+            <span class="expertise-title">Questions and next steps</span>
+            I also offer cognitive coaching, using questions to examine goals and assumptions. In technical work, I question the proposed approach as well as the problem definition. We consider the consequences and agree on a next step that fits the constraints.
         </div>
     </div>
 
@@ -304,7 +309,7 @@ key: consultations
 
     <div class="cta-container">
         <h2>Ready to level up?</h2>
-        <p>Kick off your coding journey with a <strong>free 30-minute consultation</strong> to see how things fit for you. It’s a no-pressure way for us to figure out what you need and how I can help.</p>
+        <p>Bring a problem you’re facing or a goal you’re working toward to a <strong>free 30-minute consultation</strong>. We’ll talk it through and see whether mentoring or technical consulting fits your situation.</p>
 
         <a href="#book-consultation" class="cta-button">Book Free Consultation</a>
 

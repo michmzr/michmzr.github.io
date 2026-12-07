@@ -154,8 +154,15 @@ class WebsiteTest < Minitest::Test
         [old_body, new_body].each { |body| body.css('script, style, .provider-panel').remove }
         assert_equal old_body.text.split.join(' '), new_body.text.split.join(' '), "Changed article prose: #{path}"
       end
-      old.css('.article__content h1[id], .article__content h2[id], .article__content h3[id], .article__content h4[id]').each do |heading|
-        assert current.xpath('//*[@id=$id]', nil, id: heading['id']).any?, "Lost fragment #{heading['id']} in #{path}"
+      heading_scope = path == 'about.html' ? '.page-body' : '.article__content'
+      headings = (1..4).map { |level| "#{heading_scope} h#{level}[id]" }.join(', ')
+      old.css(headings).each do |heading|
+        targets = current.xpath('//*[@id=$id]', nil, id: heading['id'])
+        if path == 'about.html'
+          assert_equal 1, targets.size, "Expected one target for ##{heading['id']} in #{path}"
+        else
+          assert targets.any?, "Lost fragment #{heading['id']} in #{path}"
+        end
       end
       old.css('a[href*="assets/docs/"]').each do |link|
         assert current.css('a').any? { |a| a['href'] == link['href'] }, "Lost download #{link['href']}"
