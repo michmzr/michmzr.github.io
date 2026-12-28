@@ -3,7 +3,7 @@ const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const origin = process.env.SITE_URL || 'http://127.0.0.1:4174';
-const output = process.env.REVIEW_OUTPUT || 'tmp/business/screenshots';
+const output = process.env.REVIEW_OUTPUT || '.bundle/business/screenshots';
 fs.mkdirSync(output, { recursive: true });
 (async () => {
   const browser = await chromium.connectOverCDP(process.env.LIMEN_CDP_URL);
@@ -53,6 +53,7 @@ fs.mkdirSync(output, { recursive: true });
       await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
       if (width < 1024) await page.locator('[data-menu-toggle]').click();
       assert.ok(await page.locator('#site-navigation a').evaluateAll(nodes => nodes.every(n => n.getBoundingClientRect().height <= Math.max(44, parseFloat(getComputedStyle(n).lineHeight)) + 1)), 'navigation labels must not split at 200% text, width ' + width);
+      assert.ok(await page.locator('.header-actions button').evaluateAll(nodes => nodes.every(n => getComputedStyle(n).whiteSpace === 'nowrap')), 'header control labels must not split');
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), '200% text overflow at ' + width);
       await page.screenshot({ path: `${output}/${width}-text200.png`, fullPage: true });
       await page.screenshot({ path: `${output}/${width}-text200-top.png` });

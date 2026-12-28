@@ -20,6 +20,9 @@
   .business-landing .business-hero, .business-landing .business-report { padding: var(--lg) var(--md); }
   .business-summary { grid-template-columns: 1fr; gap: var(--md); }
 }
+@media (max-width: 479px) {
+  .business-hero h1, .business-hero h2 { font-size: 1.5rem; }
+}
 .index-intro { display: grid; grid-template-columns: 1.6fr 1fr; gap: var(--section); padding-bottom: var(--section); align-items: end; }
 .index-intro h1 { margin: 0; }
 .index-intro-side p { max-width: 38ch; color: var(--muted); margin-bottom: var(--md); }
