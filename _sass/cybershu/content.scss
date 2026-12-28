@@ -1,3 +1,25 @@
+.business-landing { max-width: 70ch; }
+.business-landing .business-hero { background: var(--navy); color: var(--cream); padding: var(--xl); }
+.business-hero h1, .business-hero h2 { font-size: 2rem; margin-top: 0; }
+.business-hero p { color: var(--role); }
+.business-hero .eyebrow { color: var(--on-dark); }
+.business-hero :focus-visible { outline-color: var(--cream); }
+.business-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--md) var(--lg); }
+.business-actions > a { min-height: 44px; display: inline-flex; align-items: center; }
+.business-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--lg); margin: 0; padding-block: var(--lg); border-bottom: 1px solid var(--navy); }
+.business-summary dt { font-size: .875rem; color: var(--muted); }
+.business-summary dd { margin: var(--sm) 0 0; }
+.business-landing section { margin-top: var(--xxl); }
+.business-landing section > h2:first-child { margin-top: 0; }
+.business-landing .business-report { border: 1px solid var(--navy); border-top: 2px solid var(--navy); padding: var(--xl); }
+.business-report-label { font-weight: 600; }
+.business-report h2 { margin-top: var(--lg); }
+.business-report h3 { font-size: 1.125rem; }
+.business-email { display: inline-block; padding-block: var(--sm); min-height: 44px; font-weight: 600; overflow-wrap: anywhere; }
+@media (max-width: 767px) {
+  .business-landing .business-hero, .business-landing .business-report { padding: var(--lg) var(--md); }
+  .business-summary { grid-template-columns: 1fr; gap: var(--md); }
+}
 .index-intro { display: grid; grid-template-columns: 1.6fr 1fr; gap: var(--section); padding-bottom: var(--section); align-items: end; }
 .index-intro h1 { margin: 0; }
 .index-intro-side p { max-width: 38ch; color: var(--muted); margin-bottom: var(--md); }

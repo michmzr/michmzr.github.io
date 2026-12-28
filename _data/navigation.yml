@@ -20,5 +20,7 @@ header:
       en      : &EN       About
       # @end locale config
     url: /about.html
+  - title: Dla firm
+    url: /dla-firm/
   - title: Contact
     url: /contact.html
