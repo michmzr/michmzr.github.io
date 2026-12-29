@@ -252,6 +252,7 @@ This inventory is the content and behavior baseline for the new design, not a re
 | Technical article | `_posts/`, `article` layout | Long-form reading, heading anchors, table of contents, highlighted code, screenshots and links. Preserve per-post routes, metadata and previous/next navigation. |
 | Talk or webinar resource | Same article layout; Polish conference notes and webinar posts | Keep presentation downloads, reference lists and feedback forms visible. Allow video or PDF content without applying the portrait hero layout. |
 | Consultations | `/consultations.html` | Preserve expertise and offering groups, six detailed learning paths, pricing explanation and booking CTA target `#book-consultation`. Support substantial lists instead of reducing the page to short cards. |
+| Business diagnosis | `/dla-firm/` | Polish, single-process offer with compact dark hero, email CTA, inline fictional report and explicit payment/scope limits. Stack all actions in normal flow on mobile. Keep separate from developer booking. |
 | Contact | `/contact.html` | Email is the primary contact action, followed by LinkedIn, X and GitHub profile links with visible names and decorative icons. Use the configured author email and profile handles. Keep the complete address selectable and readable on narrow screens. |
 | Profile | `/about.html` | Readable biography, experience and technology lists, social links and the author's disclaimer. Portrait is optional. |
 | Developer setup | `/uses.html` | Preserve category headings and labeled hardware/software lists with inline links. No mandatory cards or marketing CTA. |
@@ -368,6 +369,7 @@ The initial color and border transitions last 150ms with `ease-out`; this timing
 | Technical article | Heading anchors/TOC, deep lists, inline code, long code lines, screenshots, footer metadata and previous/next |
 | Conference resources | Polish copy, PDF/download fallback, resource lists and Tally wrapper with the provider unavailable |
 | Consultations | Full learning-path copy, booking fragment, involve.me wrapper, pricing and mobile content flow |
+| Business diagnosis | Polish language, price/duration/output summary, safe email contact, report fragment, explicit fictional label and scope/payment limits; shared responsive and keyboard checks |
 | Contact | Email priority, exact `mailto:` destination, configured LinkedIn/X/GitHub links, decorative icons, visible names, keyboard focus, narrow layout and no-JavaScript access |
 | Profile, setup and 404 | Biography and equipment lists, social links, error explanation and site navigation |
 | Shared behavior | 320/768/1024/1440px widths, 200% text, visible focus, contrast, reduced motion and page language |
